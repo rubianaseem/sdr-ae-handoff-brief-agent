@@ -1,3 +1,5 @@
+> This project now lives in https://github.com/rubianaseem/gtm-engineering
+
 # SDR-to-AE Handoff Brief Agent
 
 An agent that checks every booked meeting against a handoff checklist, sends weak handoffs back to the SDR with specific questions, and writes a one-page brief for the AE before the first call.
